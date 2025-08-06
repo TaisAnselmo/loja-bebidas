@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loja de Bebidas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Bem-vindo à Loja de Bebidas</h1>
+
+  <form id="form-usuario">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" required />
+
+    <label for="idade">Idade:</label>
+    <input type="number" id="idade" required />
+
+    <label for="cep">CEP:</label>
+    <input type="text" id="cep" required />
+
+    <button type="submit">Entrar</button>
+  </form>
+
+  <div id="produtos" style="display: none;">
+    <h2>Escolha um Produto</h2>
+
+    <button id="btn-cerveja" type="button">Cerveja</button>
+    <button id="btn-agua" type="button">Água Mineral</button>
+    <button id="btn-refrigerante" type="button">Refrigerante</button>
+    <button id="btn-cigarro" type="button">Cigarros</button>
+
+    <!-- Cerveja -->
+    <div id="opcoes-cerveja" style="display: none; margin-left: 20px; margin-top: 10px;">
+      <h3>Cervejas:</h3>
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="5" value="Skol" />
+        Skol - R$ 5,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="7" value="Brahma" />
+        Brahma - R$ 7,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="8" value="Heineken" />
+        Heineken - R$ 8,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+    </div>
+
+    <!-- Água Mineral -->
+    <div id="opcoes-agua" style="display: none; margin-left: 20px; margin-top: 10px;">
+      <h3>Águas Minerais:</h3>
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="7" value="Cristal" />
+        Cristal - R$ 7,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="8" value="Villa Cristal" />
+        Villa Cristal - R$ 8,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="7" value="Diamante" />
+        Diamante - R$ 7,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+    </div>
+
+    <!-- Refrigerantes -->
+    <div id="opcoes-refrigerante" style="display: none; margin-left: 20px; margin-top: 10px;">
+      <h3>Refrigerantes:</h3>
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="10" value="Coca-Cola" />
+        Coca-Cola - R$ 10,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="8" value="Fanta" />
+        Fanta - R$ 8,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+    </div>
+
+    <!-- Cigarros -->
+    <div id="opcoes-cigarro" style="display: none; margin-left: 20px; margin-top: 10px;">
+      <h3>Cigarros:</h3>
+      <label>
+        <input type="checkbox" class="produto-checkbox" data-preco="10" value="Maço de Cigarros" />
+        Maço de Cigarros - R$ 10,00
+      </label>
+      <input type="number" min="1" value="0" class="quantidade" disabled style="width: 50px; margin-left: 10px;" />
+      <br />
+    </div>
+
+    <h3>Escolha o método de pagamento:</h3>
+    <form id="form-pagamento">
+      <label><input type="radio" name="pagamento" value="Pix" /> Pix</label><br />
+      <label><input type="radio" name="pagamento" value="Cartão de Crédito" /> Cartão de Crédito</label><br />
+      <label><input type="radio" name="pagamento" value="Cartão de Débito" /> Cartão de Débito</label><br />
+      <label><input type="radio" name="pagamento" value="Dinheiro" /> Dinheiro</label><br /><br />
+
+      <button type="submit">Finalizar Pedido</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
